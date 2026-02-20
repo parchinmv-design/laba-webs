@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Заголовок вкладки -->
+  <title>Список дел</title>
+
+  <!-- favicon -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+</head>
+
+<body>
+  <header class="app-header">
+    <h1 class="app-title">Список дел</h1>
+  </header>
+
+  <main class="app-main">
+
+    <!-- Блок добавления задачи -->
+    <section class="todo-create" aria-label="Добавление задачи">
+      <label class="todo-label" for="todo-input">Новый элемент списка</label>
+      <input
+        class="todo-input"
+        id="todo-input"
+        type="text"
+        placeholder="Например: купить хлеб"
+      />
+      <button class="btn btn-primary" type="button">Создать</button>
+      <button class="btn btn-secondary" type="button">Очистить всё</button>
+    </section>
+
+    <!-- Список задач -->
+    <section class="todo-list" aria-label="Список задач">
+      <ol class="list">
+
+        <li class="list-item">
+          <label class="item">
+            <input class="item-checkbox" type="checkbox" />
+            <span class="item-text">
+              Почесать кошку 
+              <sup class="item-date">24.08.2023</sup>
+            </span>
+          </label>
+          <button class="btn btn-danger" type="button" aria-label="Удалить">×</button>
+        </li>
+
+        <li class="list-item">
+          <label class="item">
+            <input class="item-checkbox" type="checkbox" />
+            <span class="item-text">
+              Полить картошку 
+              <sup class="item-date">04.05.2022</sup>
+            </span>
+          </label>
+          <button class="btn btn-danger" type="button" aria-label="Удалить">×</button>
+        </li>
+
+        <li class="list-item">
+          <label class="item">
+            <input class="item-checkbox" type="checkbox" />
+            <span class="item-text">
+              Сложить в лукошко 
+              <sup class="item-date">14.05.2022</sup>
+            </span>
+          </label>
+          <button class="btn btn-danger" type="button" aria-label="Удалить">×</button>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- Фильтры -->
+    <nav class="filters" aria-label="Фильтры">
+      <span class="filters-title">Показать:</span>
+      <a class="filter filter-active" href="#">Все</a>
+      <a class="filter" href="#">Активные</a>
+      <a class="filter" href="#">Выполненные</a>
+    </nav>
+
+  </main>
+
+  <!-- Футер -->
+  <footer class="app-footer">
+    <hr />
+    <small class="footer-text">Copyright © 2026</small>
+  </footer>
+
+</body>
+</html>
